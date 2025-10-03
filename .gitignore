@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.local
+
+# VSCode
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs & cache
+*.log
+*.cache/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Lock files (keep uv.lock since used by uv)
+poetry.lock
+Pipfile.lock
+
+# Jupyter (if any appear later)
+*.ipynb_checkpoints/
